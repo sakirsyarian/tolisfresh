@@ -1,1 +1,11 @@
 node_modules/
+.next/
+.env
+.env.local
+*.log
+.DS_Store
+/landing-next/.next/
+/landing-next/.env
+/landing-next/.env.local
+/landing-next/.vercel
+/landing-next/.data/
