@@ -1,0 +1,30 @@
+// Prisma schema for waitlist MVP
+// Default provider: PostgreSQL (Neon). For local dev, you can switch to SQLite by changing provider and DATABASE_URL accordingly.
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model WaitlistSignup {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String?
+  businessName String?
+  category     String? // fashion | skincare | fnb | other
+  chatsPerDay  Int?
+  whatsapp     String?
+  notes        String?
+  consent      Boolean  @default(true)
+  utmSource    String?
+  utmMedium    String?
+  utmCampaign  String?
+  referrer     String?
+  ip           String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}

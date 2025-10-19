@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0f10;
+  --fg: #ffffff;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
